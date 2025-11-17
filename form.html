@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ödeme</title>
+</head>
+<body>
+    <h3>Ödeme</h3>
+
+    <fieldset>
+        <legend>Kullanıcı Bilgileri</legend>
+        <form>
+            <label>Adınız ve Soyadınız:</label><br>
+            <input type="text" name="adsoyad"><br><br>
+
+            <label>Mail:</label><br>
+            <input type="email" name="mail"><br><br>
+
+            <label>Telefon:</label><br>
+            <input type="tel" name="telefon"><br>
+        </form>
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>Adres Bilgileri</legend>
+        <label>Adres:</label><br>
+        <textarea name="adres" rows="8" cols="30"></textarea><br><br>
+
+        <label>Posta Kodu:</label><br>
+        <input type="text" name="posta"><br><br>
+
+        <label>Ülke:</label><br>
+        <input type="text" name="ulke"><br>
+    </fieldset>
+    <br>
+    <fieldset>
+        <legend>Ödeme</legend>
+        <label>Ödeme Seçenekleri</label><br>
+        <input type="radio" name="odeme" value="kapida"> Kapıda Ödeme
+        <input type="radio" name="odeme" value="havale"> Havale
+        <input type="radio" name="odeme" value="kart"> Kart
+        <br><br>
+        <label>Kartın Üzerindeki İsim:</label><br>
+        <input type="text" placeholder="Kart ile ödeme ise..."><br><br>
+        <label>Kart Numarası:</label><br>
+        <input type="text" placeholder="Kart ile ödeme ise..."><br><br>
+        <label>Güvenlik Kodu:</label><br>
+        <input type="text" placeholder="Kart ile ödeme ise..."><br><br>
+        <button type="submit">Gönder</button>
+    </fieldset>
+
+</body>
+</html>
